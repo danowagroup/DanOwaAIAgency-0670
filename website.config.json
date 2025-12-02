@@ -1,14 +1,14 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
-    "ogImage": "/og-image.png",
+    "name": "DanOwa International LLC",
+    "tagline": "AI Automation | Media Solutions | Business Consultancy",
+    "description": "DanOwa International LLC is a California-based AI agency focused on automation, media services, and business consultancy. We help companies transform how they work by using AI in simple, effective, and realistic ways.",
+    "ogImage": "/hero-business.png",
     "twitterHandle": "",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
-      "address": ""
+      "email": "danowainternational@gmail.com",
+      "company": "DanOwa International LLC",
+      "address": "California, USA"
     },
     "legal": {
       "privacyPolicy": "/privacy",
@@ -16,6 +16,6 @@
     }
   },
   "theme": {
-    "defaultTheme": "dark"
+    "defaultTheme": "light"
   }
 }
